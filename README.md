@@ -21,7 +21,7 @@ Progress Bar สำหรับ FiveM (ESX) ที่ออกแบบให้
   - ไอเทม: `nui://nc_inventory/html/img/items/<image>.png`
 
 ## การติดตั้ง
-1. วางโฟลเดอร์ resource ไว้ใน `resources/[Play]/mythic_progbar`
+1. วางโฟลเดอร์ resource
 2. ตรวจสอบ `fxmanifest.lua` ให้ชี้ไฟล์ครบ
 3. เพิ่มใน `server.cfg`:
 
@@ -214,13 +214,6 @@ end)
 ### Callback ไม่ถูกเรียก
 - callback จะถูกเรียกจาก Lua ตอน finalize เท่านั้น
 - ถ้า `useWhileDead = false` และผู้เล่นตาย จะไม่เริ่มงาน
-
-## Smoke Test Checklist
-- เริ่ม resource ได้โดยไม่มี error
-- เรียก basic progress แล้วเห็น UI แสดงและหายเองตามเวลา
-- ยกเลิกระหว่างรันแล้ว callback ได้ `wasCancelled = true`
-- รันหลาย progress พร้อมกันแล้วแต่ละรายการจบ/หายได้ถูกต้อง
-- ไม่พบการอ้าง `actionFinish` หรือการส่ง NUI callback จาก UI ไป Lua
 
 ## Changelog (Security Update)
 - เปลี่ยนเป็น Lua-authoritative finish (ไม่พึ่ง UI callback)
